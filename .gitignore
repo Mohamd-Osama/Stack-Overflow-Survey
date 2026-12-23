@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+cleaned_survey.csv
+preprocessed_survey.csv
